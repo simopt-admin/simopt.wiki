@@ -4,7 +4,7 @@ SimOpt.org is a testbed of simulation-optimization problems. The purpose of the 
 
 For the purposes of this site, we define simulation as a very general technique for estimating statistical measures of complex systems. A system is modeled as if the random variables were known. Then values for the variables are drawn randomly from their known probability distributions. Each replication gives one observation of the system response. By simulating a system in this fashion for many replications and recording the responses, one can compute statistics concerning the results. The statistics are used for evaluation and design.
 
-The [Problems Library](https://github.com/simopt-admin/simopt/wiki/Problem-Library) contains a variety of test problems for simulation optimization. You can also share your test problems by uploading a problem using pull requests.
+The [Problem Library](https://github.com/simopt-admin/simopt/wiki/Problem-Library) contains a variety of test problems for simulation optimization. You can also share your test problems by uploading a problem using pull requests.
 
 The [paper](https://www.informs-sim.org/wsc06papers/028.pdf)
 
