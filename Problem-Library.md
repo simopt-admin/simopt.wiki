@@ -2,7 +2,7 @@
 
 | Abbreviation | Full Problem Name | Variable Class | Constraints |
 |---|---|---|---|
-| [AMBUSQ](https://github.com/simopt-admin/simopt/tree/master/Problems/AMBUSQ) | Ambulances in a Square | Continuous | Variable Bounds |
+| [AMBUSQ](https://github.com/simopt-admin/simopt/tree/master/Problems/AMBUSQ) | Ambulance Bases in a Square | Continuous | Variable Bounds |
 | [CNTNV](https://github.com/simopt-admin/simopt/tree/master/Problems/CNTNV) | Continuous Newsvendor | Continuous | Variable Bounds| 
 | [EOQ](https://github.com/simopt-admin/simopt/tree/master/Problems/EOQ) | Economic Order Quantity | Continuous | Variable Bounds | 
 | [FACLOC](https://github.com/simopt-admin/simopt/tree/master/Problems/FACLOC) | Facility Location | Continuous | Variable Bounds | 
