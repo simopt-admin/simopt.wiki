@@ -10,5 +10,5 @@
 | [MM1](https://github.com/simopt-admin/simopt/tree/master/Problems/MM1) | Metamodeling of M/M/1 Call Center| Continuous | Unconstrained | 
 | [QUEGG1](https://github.com/simopt-admin/simopt/tree/master/Problems/QUEGG1) | GI/G/1 Queue | Continuous | Variable Bounds | 
 | [SAN](https://github.com/simopt-admin/simopt/tree/master/Problems/SAN) | Stochastic Activity Network Duration | Continuous | Variable Bounds | 
-| [TOLLNW](https://github.com/simopt-admin/simopt/tree/master/Problems/TOLLNW) | TOLLNW | Continuous | Variable Bounds | 
+| [TOLLNW](https://github.com/simopt-admin/simopt/tree/master/Problems/TOLLNW) | Toll Road Improvements in a Network | Continuous | Variable Bounds | 
 
