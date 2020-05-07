@@ -3,6 +3,7 @@
 | Abbreviation | Full Solver Name | Variable Class  | Constraints  |
 |---|---|---|---|
 | [ANDFER](https://github.com/simopt-admin/simopt/tree/master/Solvers/ANDFER) | Anderson-Ferris | Continuous | Unconstrained or Variable Bounds |
+| [ASTRDF](https://github.com/simopt-admin/simopt/tree/master/Solvers/ASTRDF) | Adaptive Sampling Trust-Region Algorithm for Derivative-Free Stochastic Optimization | Continuous | Unconstrained or Variable Bounds |
 | [GASSO](https://github.com/simopt-admin/simopt/tree/master/Solvers/GASSO) | Gradient-Based Adaptive Stochastic Search for Simulation Optimization | Continuous | Unconstrained or Variable Bounds |
 | [KWCDLS](https://github.com/simopt-admin/simopt/tree/master/Solvers/KWCDLS) | Kiefer-Wolfowitz SA with Central Differences and Line Search | Continuous | Unconstrained or Variable Bounds |
 | [NELDMD](https://github.com/simopt-admin/simopt/tree/master/Solvers/NELDMD) | Nelder-Mead | Continuous | Unconstrained or Variable Bounds |
